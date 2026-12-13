@@ -1,0 +1,116 @@
+/* Căn giữa bức tranh ra giữa màn hình browser */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Khung lưới tổng thể của bức tranh */
+.container1 {
+    display: grid;
+    /* Chia lưới thành các cột và hàng theo tỷ lệ hình ảnh */
+    grid-template-columns: 1.2fr 2.5fr 1.2fr 2.2fr 2.9fr;
+    grid-template-rows: 2fr 1.2fr 2.2fr 1.6fr 2.2fr 1.8fr;
+    
+    width: 600px;
+    height: 540px;
+    background-color: #000;  /* Nền đen để tạo các đường kẻ */
+    border: 10px solid #000; /* Viền đen dày bao quanh */
+    gap: 10px;               /* Độ dày của các đường kẻ bên trong */
+    box-sizing: border-box;
+}
+
+/* Định dạng chung cho mỗi mảnh ghép */
+.item {
+    background-color: #fff; /* Màu nền mặc định là màu trắng */
+}
+
+/* --- ĐỊNH VỊ TỌA ĐỘ VÀ MÀU SẮC CHO TỪNG Ô --- */
+
+/* Khối vàng trên cùng bên trái */
+.item1 {
+    grid-area: 1 / 1 / 4 / 2;
+    background-color: #facd3e;
+}
+
+/* Khối đỏ dọc lớn bên trái */
+.item2 {
+    grid-area: 1 / 2 / 4 / 3;
+    background-color: #bf1f1f;
+}
+
+/* Khối trắng phía trên ở giữa */
+.item3 {
+    grid-area: 1 / 3 / 3 / 5;
+    background-color: #f2f5f1;
+}
+
+/* Khối trắng dọc trên cùng bên phải */
+.item4 {
+    grid-area: 1 / 5 / 2 / 6;
+    background-color: #f2f5f1;
+}
+
+/* Khối trắng nhỏ dưới ô số 4 */
+.item5 {
+    grid-area: 2 / 5 / 3 / 6;
+    background-color: #f2f5f1;
+}
+
+/* Khối trắng nằm ngang ở giữa lưới trên */
+.item6 {
+    grid-area: 3 / 3 / 4 / 5;
+    background-color: #f2f5f1;
+}
+
+/* Khối vàng vuông ở giữa bên phải */
+.item7 {
+    grid-area: 3 / 5 / 4 / 6;
+    background-color: #facd3e;
+}
+
+/* Khối trắng lớn nằm ngang ở giữa bên trái */
+.item8 {
+    grid-area: 4 / 1 / 6 / 3;
+    background-color: #f2f5f1;
+}
+
+/* Khối đỏ ở trung tâm */
+.item9 {
+    grid-area: 4 / 3 / 6 / 4;
+    background-color: #bf1f1f;
+}
+
+/* Khối đỏ nằm ngang ở phía dưới bên phải */
+.item10 {
+    grid-area: 5 / 4 / 6 / 6;
+    background-color: #bf1f1f;
+}
+
+/* Khối vàng nằm ngang góc dưới cùng bên trái */
+.item11 {
+    grid-area: 6 / 1 / 7 / 3;
+    background-color: #facd3e;
+}
+
+/* Khối trắng góc dưới ở giữa */
+.item12 {
+    grid-area: 6 / 3 / 7 / 4;
+    background-color: #f2f5f1;
+}
+
+/* Khối trắng lớn nằm ngang phía trên khối dưới cùng bên phải */
+.item13 {
+    grid-area: 4 / 4 / 5 / 6;
+    background-color: #f2f5f1;
+}
+
+/* Khối trắng nằm ngang ở góc dưới cùng bên phải */
+.item14 {
+    grid-area: 6 / 4 / 7 / 6;
+    background-color: #f2f5f1;
+}
